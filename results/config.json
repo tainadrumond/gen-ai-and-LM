@@ -1,0 +1,15 @@
+{
+  "model": "facebook/opt-125m",
+  "parameters_M": 125.2,
+  "prunable_layers": 72,
+  "prunable_weights_M": 84.9,
+  "seqlen": 2048,
+  "calibration_samples": 64,
+  "eval_chunks": 40,
+  "dataset": "Salesforce/wikitext / wikitext-2-raw-v1",
+  "main_sparsity": 0.5,
+  "device": "cpu",
+  "dtype": "torch.float32",
+  "seed": 0,
+  "ppl_dense": 27.568
+}
